@@ -1,0 +1,43 @@
+Resumen Ejecutivo
+Proyecto de Gestión de Clientes
+Descripción 
+Este proyecto es un sistema de gestión de clientes que permite facilitar la gestión de información relacionada con los clientes de la empresa, a través de un sistema sencillo y eficiente que permita realizar operaciones básicas como Registrar, Ver listado, Actualizar, Eliminar sobre los datos de los clientes.
+
+Problema Identificado
+Una de las problemáticas con las que se cuenta es que no contienen una gestión adecuada de los clientes es decir en ocasiones no realizan el registro de los clientes y no contiene toda la informacion necesaria para contactarlos como el correo o el teléfono y en ocasiones no se realiza la actualización de los datos ya que es esto lo manejan de forma ambigua mediante una libreta es por ello que se pretende realizar un sistema que permita registrar a los clientes nuevos, darlos de baja y actualizar sus datos para que con ello puedan tener una mejor gestión de los mismos y puedan ser más eficientes en su servicio
+
+Solución
+La implementación de un sistema el cual permita realizar la gestión de los cliente de manera más sencilla permitiendo realizar las siguientes acciones
+Registro del cliente: Ayuda a crear el registro de un cliente nuevo proporcionando su Nombre, Correo, Teléfono y Dirección
+Actualizar datos del cliente: este nos ayudara modificar los datos que se registraron al inicio del cliente con la intención de estos sean los correctos
+Eliminar cliente: Nos permitirá eliminar toda la informacion de un cliente el cual allá decidido romper cualquier relación laboral con la empresa
+Lista de cliente: este nos permitirá visualizar toda la informacion que se tienen como por ejemplo los nombres de los clientes con toda su informacion
+
+Estructura 
+El sistema cuenta con la siguiente estructura
+Registro del cliente
+Actualizar datos del cliente
+Eliminar cliente
+Lista de cliente
+
+Tecnologías Utilizadas:
+Lenguaje de Programación: Java.
+Entorno de Desarrollo: Eclipse IDE.
+Base de Datos: Conexión a base de datos relacional MySQL para almacenar la información de los clientes.
+Tecnología Web: Servlets y JSP para la creación de interfaces web interactivas y dinámicas
+Versión de Java: Java 23
+Servidores de Aplicación: Apache Tomcat
+Servidores Web: Apache
+Instalación
+Ambiente del Desarrollo
+Clonar Repositorio
+"Git Clone Repo":https://github.com/AbimaelBecerril/ProyectoGestion.git
+Navega al directorio del proyecto:
+"Navegacion Directorio del proyecto":https://github.com/AbimaelBecerril/ProyectoGestion
+Beneficios para el Usuario:
+Eficiencia: La aplicación reduce el tiempo y los errores asociados con la gestión manual de los datos de los clientes.
+Accesibilidad: Al estar basada en la web, permite el acceso desde cualquier dispositivo con conexión a Internet, mejorando la flexibilidad y la movilidad.
+Seguridad: La conexión a base de datos asegura que la información de los clientes esté almacenada de manera segura y accesible solo por usuarios autorizados.
+Escalabilidad: El sistema puede ampliarse para incluir más funcionalidades o integrar nuevos módulos a medida que la empresa crezca.
+Conclusión: La aplicación web para la gestión de clientes representa una solución práctica y eficiente para administrar la información de los clientes de manera centralizada. Su estructura flexible y la conexión a base de datos garantizan que la empresa pueda gestionar sus datos de manera efectiva, mejorando la productividad y reduciendo los errores asociados con procesos manuales.
+
