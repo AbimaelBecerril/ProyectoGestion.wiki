@@ -19,25 +19,3 @@ Registro del cliente
 Actualizar datos del cliente
 Eliminar cliente
 Lista de cliente
-
-Tecnologías Utilizadas:
-Lenguaje de Programación: Java.
-Entorno de Desarrollo: Eclipse IDE.
-Base de Datos: Conexión a base de datos relacional MySQL para almacenar la información de los clientes.
-Tecnología Web: Servlets y JSP para la creación de interfaces web interactivas y dinámicas
-Versión de Java: Java 23
-Servidores de Aplicación: Apache Tomcat
-Servidores Web: Apache
-Instalación
-Ambiente del Desarrollo
-Clonar Repositorio
-"Git Clone Repo":https://github.com/AbimaelBecerril/ProyectoGestion.git
-Navega al directorio del proyecto:
-"Navegacion Directorio del proyecto":https://github.com/AbimaelBecerril/ProyectoGestion
-Beneficios para el Usuario:
-Eficiencia: La aplicación reduce el tiempo y los errores asociados con la gestión manual de los datos de los clientes.
-Accesibilidad: Al estar basada en la web, permite el acceso desde cualquier dispositivo con conexión a Internet, mejorando la flexibilidad y la movilidad.
-Seguridad: La conexión a base de datos asegura que la información de los clientes esté almacenada de manera segura y accesible solo por usuarios autorizados.
-Escalabilidad: El sistema puede ampliarse para incluir más funcionalidades o integrar nuevos módulos a medida que la empresa crezca.
-Conclusión: La aplicación web para la gestión de clientes representa una solución práctica y eficiente para administrar la información de los clientes de manera centralizada. Su estructura flexible y la conexión a base de datos garantizan que la empresa pueda gestionar sus datos de manera efectiva, mejorando la productividad y reduciendo los errores asociados con procesos manuales.
-
